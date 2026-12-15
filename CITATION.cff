@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
 title: "QualitativeCodingApp"
+date-released: 2026-12-15
 authors:
   - family-names: Stadel
     given-names: Marie
