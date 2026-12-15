@@ -15,10 +15,15 @@ coding includes beep and day familiarization notes. Codebooks can
 optionally include hierarchical levels, which are displayed in different
 colors. The screenshots below illustrate an earlier version of the app.
 
-This app was build as part of the project “Assessing Daily Life
+This app was originally build in 2025 as part of the project “Assessing Daily Life
 Activities: Comparing Predefined Categories with the Qualitative
 Analysis of Open-Ended Responses in Experience Sampling Methodology
 (ESM)” Marie Stadel, Anna M. Langener, Katie Hoemann, Laura Bringmann.
+
+It was further developed in 2026 for the project "Open-Ended Items in 
+Experience Sampling Methodology: A Qualitative Approach" Marie Stadel,
+Leonie Schorrlepp, Yong Zhang, Jennifer Chen, Eeske van Roekel, & Dominique Maciejewski.
+
 
 ![](Images/Example_app1.jpg)
 
@@ -251,5 +256,4 @@ and coded responses.
 
 ## Questions/Problems?
 
-Write an email to anna.m.langener\[at\]dartmouth.edu, langener95\[at\]gmail.com,
-or m.stadel\[at\].tilburguniversity.edu
+Write an email to langener95\[at\]gmail.comor m.stadel\[at\].tilburguniversity.edu
